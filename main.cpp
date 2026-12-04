@@ -33,16 +33,30 @@ void reverse_text() {
     (void)rev;
 }
 
+void midpoint_value() {
+    int a = 14, b = 30;
+    int mid = (a + b) / 2;
+    (void)mid;
+}
+
+void sum_squares() {
+    int acc = 0;
+    for (int i = -5; i <= 5; ++i) acc += i * i;
+    (void)acc;
+}
+
 extern "C" int still_thorn();
-extern "C" void still_grove();
-extern "C" void swift_kite();
+extern "C" void verdant_delta();
+extern "C" void bright_summit();
 
 int main() {
     square_value();
     greatest_divisor();
     is_prime();
     reverse_text();
-    still_grove();
-    swift_kite();
+    midpoint_value();
+    sum_squares();
+    verdant_delta();
+    bright_summit();
     return still_thorn();
 }
