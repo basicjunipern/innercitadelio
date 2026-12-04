@@ -1,12 +1,6 @@
 #include <string>
 #include <vector>
 
-void square_value() {
-    int x = 12;
-    int square = x * x;
-    (void)square;
-}
-
 void greatest_divisor() {
     int a = 48, b = 18;
     while (b != 0) {
@@ -65,11 +59,12 @@ void vector_max() {
 }
 
 extern "C" int still_thorn();
-extern "C" void bright_vale();
-extern "C" void still_haven();
+extern "C" void radiant_cove();
+extern "C" void hidden_summit();
+extern "C" void quiet_lantern();
+extern "C" void verdant_lantern();
 
 int main() {
-    square_value();
     greatest_divisor();
     is_prime();
     reverse_text();
@@ -77,7 +72,9 @@ int main() {
     sum_squares();
     sum_evens();
     vector_max();
-    bright_vale();
-    still_haven();
+    radiant_cove();
+    hidden_summit();
+    quiet_lantern();
+    verdant_lantern();
     return still_thorn();
 }
