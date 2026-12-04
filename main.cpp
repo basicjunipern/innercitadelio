@@ -45,9 +45,28 @@ void sum_squares() {
     (void)acc;
 }
 
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
+void vector_max() {
+    std::vector<int> values;
+    values.push_back(11);
+    values.push_back(29);
+    values.push_back(7);
+    int best = values[0];
+    for (std::size_t i = 1; i < values.size(); ++i) {
+        if (values[i] > best) best = values[i];
+    }
+    (void)best;
+}
+
 extern "C" int still_thorn();
-extern "C" void verdant_delta();
-extern "C" void bright_summit();
+extern "C" void bright_vale();
+extern "C" void still_haven();
 
 int main() {
     square_value();
@@ -56,7 +75,9 @@ int main() {
     reverse_text();
     midpoint_value();
     sum_squares();
-    verdant_delta();
-    bright_summit();
+    sum_evens();
+    vector_max();
+    bright_vale();
+    still_haven();
     return still_thorn();
 }
